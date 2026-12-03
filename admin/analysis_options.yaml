@@ -1,0 +1,16 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude:
+    - build/**
+    - web/**
+
+formatter:
+  page_width: 240
+
+linter:
+  rules:
+    directives_ordering: true
+    prefer_single_quotes: true
+    slash_for_doc_comments: false
+    unawaited_futures: true

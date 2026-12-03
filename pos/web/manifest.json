@@ -1,0 +1,12 @@
+{
+  "name": "Bazaarly POS",
+  "short_name": "Bazaarly",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#FFFFFF",
+  "description": "Bazaarly POS preview",
+  "orientation": "landscape",
+  "prefer_related_applications": false,
+  "icons": []
+}
