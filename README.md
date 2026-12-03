@@ -123,13 +123,18 @@ admin/lib/
     data/           Admin repository, Supabase, session and download sources
     features/       auth, shell, overview, shops, tablets, payments, admins
     models/
+supabase/           Backend schema, row-level security, admin functions and demo data
 ```
 
 ## Building
 
 **Requirements:** Flutter 3.47 or later, the Android SDK for the POS, and a Supabase project.
 
-1. **Create the backend.** Make a Supabase project, turn off **Confirm email**, and run the SQL files in the SQL Editor in order: sync tables, Platform Admin setup (with your admin email on its last line), then admin accounts.
+1. **Create the backend.** Make a Supabase project, turn off **Confirm email**, and run the files in [`supabase/`](supabase) in the SQL Editor:
+   - `1_sync_tables.sql`: the sync tables and row-level security.
+   - `3_platform_admin_setup.sql`: shop accounts, payments, tablet locks and the admin functions. First create your admin login in Authentication → Users and put its email on the file's last line.
+   - `4_platform_admin_accounts.sql`: managing platform admins.
+   - `2_demo_shop.sql` (optional): a demo shop with sample data. Sign up a shop from the POS first, put its email on line 2, run the file, then sync the tablet.
 2. **Add the config.** Create `config/supabase.json` in both `pos/` and `admin/`. Use the publishable (anon) key, never the `service_role` key. These files are gitignored.
 
    ```json
