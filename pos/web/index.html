@@ -5,10 +5,23 @@
   <meta charset="UTF-8">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
   <meta name="description" content="Bazaarly POS preview">
+  <meta name="theme-color" content="#FAF8F3">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Bazaarly POS">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+  <link rel="icon" type="image/png" href="favicon.png">
   <title>Bazaarly POS</title>
   <link rel="manifest" href="manifest.json">
+  <style>
+    html, body { margin: 0; height: 100%; background: #FAF8F3; }
+    #splash { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; background: #FAF8F3; }
+    #splash img { width: 96px; height: auto; }
+  </style>
 </head>
 <body>
+  <div id="splash"><img src="logo.svg" alt=""></div>
+  <script>window.addEventListener('flutter-first-frame', function () { var splash = document.getElementById('splash'); if (splash) splash.remove(); });</script>
   <script src="flutter_bootstrap.js" async></script>
 </body>
 </html>
